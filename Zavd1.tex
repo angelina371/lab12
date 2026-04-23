@@ -1,0 +1,65 @@
+\PassOptionsToPackage{unicode}{hyperref} 
+\documentclass{beamer}
+
+
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ukrainian]{babel}
+\usepackage{graphicx}
+\usepackage{amssymb} 
+
+\usefonttheme[onlymath]{serif}
+
+
+\newcommand{\mytheme}{Madrid} 
+\usetheme{\mytheme}
+
+
+\usecolortheme{seahorse} 
+
+
+\title{Тема: \mytheme}
+\author{Семенюк Ангеліна}
+\date{\today}
+
+\begin{document}
+
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+
+\section{Приклад}
+\begin{frame}{Список у темі \mytheme}
+    \begin{itemize}
+        \item<1-> Перший пункт
+        \item<2-> Другий пункт
+        \item<3-> Третій пункт
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Математика}
+    Формула площі квадрата:
+    \[
+    S = a^2
+    \]
+\end{frame}
+
+
+\begin{frame}{Графіка}
+    \begin{center}
+        \includegraphics[width=0.4\textwidth]{example-image}
+    \end{center}
+\end{frame}
+
+\begin{frame}{Висновок}
+\begin{itemize}
+    \item Найкраща тема: Madrid
+    \item Найкращий колір: seahorse
+    \item Тема Madrid має стриманий та академічний вигляд, зручну структуру слайдів і добре підходить для навчальних презентацій.
+    \item Кольорова схема seahorse забезпечує м’які контрасти та комфортне сприйняття інформації.
+\end{itemize}
+\end{frame}
+\end{document}
